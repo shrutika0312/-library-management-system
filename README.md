@@ -15,3 +15,9 @@ this is my first-demo project
 - Delete book records
 - Issuer books
 - Return books
+
+
+## Branching stratergy
+- main: Stable code
+- Feature-login
+- feature-books:Student management functionality
